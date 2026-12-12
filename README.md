@@ -13,3 +13,12 @@ usage: vtclass.py -c <HASH>
 will give you best guess of classification for that binary.. numbers are low right now, need to train system for better scores.
 
 oh yeah, don't forget to plug in your VT API key or you will #fail
+
+
+Check out my other projects!
+
+https://crivia.tv
+
+https://app.plex.tv
+
+https://beehiveful.com
